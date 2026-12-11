@@ -7,7 +7,10 @@ authors = [
     { name = "Tomas Beuzen", email = "tomas.beuzen@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "matplotlib>=3.11.2",
+    "pandas>=3.1.2",
+]
 
 [build-system]
 requires = ["uv_build>=0.11.7,<0.12.0"]
