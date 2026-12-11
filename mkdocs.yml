@@ -1,0 +1,8 @@
+site_name: snakegrow documentation
+theme:
+  name: material
+nav:
+  - Home: index.md
+plugins:
+  - search
+  - include-markdown
