@@ -25,6 +25,7 @@ dev = [
     "notebook>=7.6.6",
     "pytest>=9.2.0",
     "pytest-cov>=7.1.0",
+    "pytest-mpl>=0.19.0",
     "ruff>=0.17.7",
 ]
 
@@ -33,3 +34,15 @@ name = "testpypi"
 url = "https://test.pypi.org/simple/"
 publish-url = "https://test.pypi.org/legacy/"
 explicit = true
+
+[tool.ruff]
+line-length = 88
+
+[tool.ruff.lint]
+select = [
+    "E",   # pycodestyle errors
+    "F",   # Pyflakes
+    "I",   # isort
+    "UP",  # pyupgrade
+    "B",   # flake8-bugbear
+]
